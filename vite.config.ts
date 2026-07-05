@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/RaiyanAhammadPortfolio/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
