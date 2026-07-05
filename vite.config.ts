@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
 
+// Standalone portfolio config
 export default defineConfig(() => {
   return {
     base: '/rynfolio/',
